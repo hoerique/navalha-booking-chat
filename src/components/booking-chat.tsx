@@ -158,6 +158,22 @@ export function BookingChat() {
       block: "end",
     });
   }, [messages, typing]);
+  // O teclado virtual (iOS/Android) encolhe a visual viewport sem alterar `100dvh`,
+  // deixando o campo e o botão de enviar atrás do teclado. Comparamos a altura real.
+  useEffect(() => {
+    const viewport = window.visualViewport;
+    if (!viewport) return;
+    const root = document.documentElement;
+    const applyHeight = () => root.style.setProperty("--app-height", `${viewport.height}px`);
+    applyHeight();
+    viewport.addEventListener("resize", applyHeight);
+    viewport.addEventListener("scroll", applyHeight);
+    return () => {
+      viewport.removeEventListener("resize", applyHeight);
+      viewport.removeEventListener("scroll", applyHeight);
+      root.style.removeProperty("--app-height");
+    };
+  }, []);
   async function rpc<T>(
     fn: "chat_identify" | "chat_slots" | "chat_book" | "chat_cancel",
     args: Record<string, string> = {},

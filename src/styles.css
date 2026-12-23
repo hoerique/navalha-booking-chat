@@ -453,7 +453,7 @@ input:focus-visible {
   .booking-page {
     padding: 0;
     background: var(--chat-bg);
-    height: 100dvh;
+    height: var(--app-height, 100dvh);
     min-height: 0;
   }
   .brand-heading,
@@ -463,7 +463,7 @@ input:focus-visible {
   .chat-window {
     width: 100%;
     max-width: none;
-    height: 100dvh;
+    height: var(--app-height, 100dvh);
     min-height: 0;
     border: 0;
     border-radius: 0;
