@@ -510,7 +510,7 @@ export function BookingChat() {
               ref={input}
               value={text}
               maxLength={60}
-              disabled={busy || !ready}
+              disabled={busy}
               inputMode={step === "phone" ? "tel" : "text"}
               autoComplete={step === "phone" ? "tel" : step === "name" ? "name" : "off"}
               placeholder={
@@ -526,7 +526,7 @@ export function BookingChat() {
               className="send"
               type="submit"
               aria-label="Enviar"
-              disabled={busy || !ready || !text.trim()}
+              disabled={busy || !text.trim()}
             >
               <ArrowUp size={20} />
             </button>
