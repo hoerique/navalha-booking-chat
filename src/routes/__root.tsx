@@ -80,14 +80,18 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     // twitter:image here: every page without its own would inherit the root's preview image.
     meta: [
       { charSet: "utf-8" },
-      { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Barbearia Navalha" },
-      { name: "description", content: "Agende corte e barba pelo chat da Barbearia Navalha." },
+      {
+        name: "viewport",
+        content:
+          "width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content",
+      },
+      { title: "BETEL BARBER" },
+      { name: "description", content: "Agende corte e barba pelo chat da BETEL BARBER." },
       { name: "author", content: "Lovable" },
-      { property: "og:title", content: "Barbearia Navalha" },
+      { property: "og:title", content: "BETEL BARBER" },
       {
         property: "og:description",
-        content: "Agende corte e barba pelo chat da Barbearia Navalha.",
+        content: "Agende corte e barba pelo chat da BETEL BARBER.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },

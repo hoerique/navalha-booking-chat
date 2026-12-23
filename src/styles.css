@@ -42,6 +42,11 @@
   box-sizing: border-box;
   border-color: var(--border);
 }
+html {
+  /* Impede o iOS de inflar as fontes no modo paisagem. */
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
 body {
   margin: 0;
   background: var(--background);
@@ -49,10 +54,15 @@ body {
   font-family: var(--font-sans);
   font-size: 14px;
   -webkit-font-smoothing: antialiased;
+  /* Evita o "pull to refresh" e a rolagem elástica atrás do chat. */
+  overscroll-behavior-y: none;
 }
 button,
 input {
   font: inherit;
+  /* Remove o atraso de 300ms e o destaque azul ao tocar no mobile. */
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
 }
 button {
   cursor: pointer;
@@ -455,6 +465,7 @@ input:focus-visible {
     background: var(--chat-bg);
     height: var(--app-height, 100dvh);
     min-height: 0;
+    overflow: hidden;
   }
   .brand-heading,
   .page-footnote {
@@ -470,7 +481,8 @@ input:focus-visible {
     box-shadow: none;
   }
   .chat-header {
-    padding: 17px 18px;
+    /* Respeita o notch/barra de status do iPhone em tela cheia. */
+    padding: calc(17px + env(safe-area-inset-top)) 18px 17px;
   }
   .chat-log {
     padding: 20px 17px;

@@ -20,7 +20,7 @@ export const SLOTS = [
   "17:30",
 ];
 export const OPENING =
-  "Oi! Sou o assistente da Barbearia Navalha. Me passa seu telefone com DDD para eu te reconhecer.";
+  "Oi! Sou o assistente da BETEL BARBER. Me passa seu telefone com DDD para eu te reconhecer.";
 export function normalizePhone(value: string) {
   return value.replace(/\D/g, "");
 }

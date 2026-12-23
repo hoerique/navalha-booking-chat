@@ -3,12 +3,12 @@ import { BookingChat } from "@/components/booking-chat";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Barbearia Navalha | Agende seu horário" },
+      { title: "BETEL BARBER | Agende seu horário" },
       {
         name: "description",
-        content: "Agende corte e barba em um minuto pelo chat da Barbearia Navalha.",
+        content: "Agende corte e barba em um minuto pelo chat da BETEL BARBER.",
       },
-      { property: "og:title", content: "Barbearia Navalha | Agende seu horário" },
+      { property: "og:title", content: "BETEL BARBER | Agende seu horário" },
       {
         property: "og:description",
         content:

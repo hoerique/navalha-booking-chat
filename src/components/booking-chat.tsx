@@ -408,14 +408,14 @@ export function BookingChat() {
         <span className="brand-eyebrow">
           <span /> SEU TEMPO. SEU ESTILO.
         </span>
-        <h1>Barbearia Navalha</h1>
+        <h1>BETEL BARBER</h1>
         <p>Agende seu horário em um minuto</p>
       </div>
-      <section className="chat-window" aria-label="Chat de agendamento da Barbearia Navalha">
+      <section className="chat-window" aria-label="Chat de agendamento da BETEL BARBER">
         <header className="chat-header">
-          <div className="avatar">N</div>
+          <div className="avatar">B</div>
           <div className="header-name">
-            <h2>Barbearia Navalha</h2>
+            <h2>BETEL BARBER</h2>
             <p>
               <span className="online-dot" />
               assistente · online
